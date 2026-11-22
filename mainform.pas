@@ -318,7 +318,11 @@ begin
     if not FilenameIsAbsolute(S) then S := AppPath + S;
   end
   else
-    S := AppPath + 'logs' + PathDelim + ReplacePathDelimiters(ExtractFileNameOnly(DBName)) + '.log';
+  begin
+    if AppConfig.LocalUserSettings in [lusGlobal, lusPreLocal] then S := AppPath
+    else S := AppUserCfgPath;
+    S := S + 'logs' + PathDelim + ReplacePathDelimiters(ExtractFileNameOnly(DBName)) + '.log';
+  end;
   MyLog.FileName := S;
 end;
 

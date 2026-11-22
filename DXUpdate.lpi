@@ -114,7 +114,7 @@
         <PackageName Value="LCL"/>
       </Item1>
     </RequiredPackages>
-    <Units Count="3">
+    <Units Count="4">
       <Unit0>
         <Filename Value="DXUpdate.lpr"/>
         <IsPartOfProject Value="True"/>
@@ -132,6 +132,11 @@
         <IsPartOfProject Value="True"/>
         <UnitName Value="DXUpdateStrConsts"/>
       </Unit2>
+      <Unit3>
+        <Filename Value="mylogger.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="MyLogger"/>
+      </Unit3>
     </Units>
   </ProjectOptions>
   <CompilerOptions>

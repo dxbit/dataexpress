@@ -47,9 +47,6 @@ var
 
 implementation
 
-uses
-  appsettings;
-
 { TMyLogger }
 
 constructor TMyLogger.Create;

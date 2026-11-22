@@ -8,7 +8,7 @@ object DXUpdateFm: TDXUpdateFm
   ClientHeight = 79
   ClientWidth = 320
   Position = poScreenCenter
-  LCLVersion = '4.3.0.0'
+  LCLVersion = '4.5.0.0'
   OnCreate = FormCreate
   OnShow = FormShow
   object Shape1: TShape
